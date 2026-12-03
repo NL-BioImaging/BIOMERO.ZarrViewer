@@ -1,5 +1,7 @@
 # BIOMERO OME-Zarr Viewer
 
+> 🧩 **Standalone tool, also integrated in <img src="https://raw.githubusercontent.com/NL-BioImaging/OMERO.biomero/refs/tags/v1.2.1/webapp/src/img/biomero-logo.svg" alt="BIOMERO" height="16" style="height:16px; width:auto; vertical-align:middle;"> BIOMERO 2.0** — Use it on its own (see below), or as part of a complete FAIR infrastructure: see the [**NL-BIOMERO Documentation**](https://nl-bioimaging.github.io/NL-BIOMERO/) 📖
+
 <img src="https://raw.githubusercontent.com/NL-BioImaging/BIOMERO.ZarrViewer/main/docs/assets/biomero-logo.svg" alt="BIOMERO" height="28">
 
 Explore OME-Zarr images and segmentation results directly from OMERO.web.
